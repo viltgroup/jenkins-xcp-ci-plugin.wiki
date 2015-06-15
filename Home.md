@@ -10,7 +10,6 @@
 
 ### Plugin use
 
- - [Installing plugin](install-plugin)
  - [Global configurations](global-configuration)
  - Job Management
   - [Build xCP application](build-xcp-application)
