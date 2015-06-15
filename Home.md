@@ -4,7 +4,7 @@
 
 ## Supported versions
 
- This plugin was only tested with xCP 2.1 . However, it should also work with early versions.
+ This plugin was only tested with xCP 2.1 . However, it should also work with current versions.
  
 ## How-to's
 
@@ -19,7 +19,5 @@
 ### Development
 
  - [Source Code][source_code]
- - [Releasing a new version][release_new_version]
 
 [source_code]:../tree/master
-[release_new_version]:https://artemis.vilt-group.com/joao.ribeiro/jenkins-plugin-center/wikis/home
