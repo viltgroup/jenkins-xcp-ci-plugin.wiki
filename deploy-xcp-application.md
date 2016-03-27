@@ -53,4 +53,6 @@ You should also configure the *Run Path* to use for the deployment execution. Th
 
 ![deployconfig5](images/deployconfig5.png)
 
+**Note:** If you have just upgraded xMS tools then delete the old _./rundeploy_ folder.
+
 All done, you can now run your new Job to deploy your xCP Application!
